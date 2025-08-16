@@ -1,0 +1,9 @@
+def add(): #fun def
+
+a=int("enter 1st "input())
+
+b=int("enter 2nd" input())
+
+return(a*b)
+
+print(add())#fun call
